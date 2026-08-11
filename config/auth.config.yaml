@@ -1,0 +1,9 @@
+auth:
+  issuer: "authapi.softdevelop.io"
+  access_token:
+    algorithm: "RS256"
+    expiration_hours: 24
+  key_rotation:
+    enabled: false
+    rotation_days: null
+    grace_period_hours: null
