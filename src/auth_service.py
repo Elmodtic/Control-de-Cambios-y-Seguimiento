@@ -1,10 +1,10 @@
-"""AuthService: capa de aplicacion que expone login/refresh usando TokenProvider."""
+"""AuthService: capa de aplicacion que expone login/validacion usando TokenProvider."""
 
-from src.token_provider import TokenProvider
+from src.token_provider import TokenProvider, RotatingTokenProvider
 
 
 class AuthService:
-    def __init__(self, token_provider: TokenProvider):
+    def __init__(self, token_provider: "TokenProvider | RotatingTokenProvider"):
         self.token_provider = token_provider
 
     def login(self, subject: str, now: float) -> str:
